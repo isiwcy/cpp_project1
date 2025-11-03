@@ -6,3 +6,4 @@ std::cout << "Sum 3+5=" << sum(3,5) << std::endl;
 std::cout << "Factorial 5=" << factorial(5) << std::endl;
 return 0;
 }
+// зміни main 2
