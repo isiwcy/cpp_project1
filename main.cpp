@@ -7,3 +7,4 @@ std::cout << "Factorial 5=" << factorial(5) << std::endl;
 return 0;
 }
 // зміни main 2
+// зміни feature1 3
