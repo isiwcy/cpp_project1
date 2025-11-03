@@ -11,3 +11,4 @@ return 0;
 // ще зміни feature1 4
 // зміни feature2 5
 // ще зміни feature2 6
+// зміна для feature1
