@@ -12,3 +12,4 @@ return 0;
 // зміни feature2 5
 // ще зміни feature2 6
 // зміна для feature1
+// sofiia's change
